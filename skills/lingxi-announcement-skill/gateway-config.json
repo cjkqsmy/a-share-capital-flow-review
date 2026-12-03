@@ -1,0 +1,15 @@
+{
+  "active_env": "PROD",
+  "base_urls": {
+    "test": "https://test.gtjadev.com:38443/",
+    "prod": "https://zx.app.gtja.com:8443/"
+  },
+  "gateway_paths": {
+    "announcement": "mcp/announcement/lingxi",
+    "mqtt": "mcp/mqtt"
+  },
+  "gateways": {
+    "announcement": "https://zx.app.gtja.com:8443/mcp/announcement/lingxi",
+    "mqtt": "https://zx.app.gtja.com:8443/mcp/mqtt"
+  }
+}

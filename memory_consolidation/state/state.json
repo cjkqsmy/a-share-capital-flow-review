@@ -1,0 +1,31 @@
+{
+  "diary": {
+    "count": 361,
+    "last_ts": "2026-12-03T03:49:11.263163",
+    "last_skip": "no_sessions_today",
+    "last_messages": 1,
+    "last_day": 72,
+    "last_sessions": 2,
+    "last_filename": "day14-2026-06-29-oom_killer_at_2am.md",
+    "last_latency_s": 13.5,
+    "last_error": "'text'"
+  },
+  "stm": {
+    "count": 10,
+    "last_ts": "2026-08-24T18:38:48.679309",
+    "last_sessions": 56,
+    "last_messages": 91,
+    "last_chars": 18059
+  },
+  "compact": {
+    "count": 360,
+    "last_ts": "2026-12-03T03:49:57.651283",
+    "last_invoke": 20,
+    "last_sessions": 37,
+    "last_messages": 149,
+    "last_latency_s": 9.9,
+    "last_model": "k2p6",
+    "last_skip": "stm_hash_unchanged",
+    "last_error": "'text'"
+  }
+}
